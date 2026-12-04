@@ -1,0 +1,16 @@
+# Python / Conda cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment / OS / Editor
+.env
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated outputs (optional: keep or ignore)
+cleaned_data/
+cleaning_report.txt
